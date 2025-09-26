@@ -1,0 +1,1 @@
+C:\Users\ACER\test\build\app\intermediates\cxx\RelWithDebInfo\681r3n4n\obj\arm64-v8a

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118579879262",
+    "project_id": "wreath-project-db101",
+    "storage_bucket": "wreath-project-db101.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118579879262:android:5d6d9126b4ebd0297083cf",
+        "android_client_info": {
+          "package_name": "com.example.wreath"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwTCKhkXiYfhv7bbgyQzNR_h0iisfKQs0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

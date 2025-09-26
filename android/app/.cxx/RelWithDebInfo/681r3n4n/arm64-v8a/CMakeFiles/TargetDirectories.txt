@@ -1,0 +1,2 @@
+C:/Users/ACER/test/android/app/.cxx/RelWithDebInfo/681r3n4n/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/ACER/test/android/app/.cxx/RelWithDebInfo/681r3n4n/arm64-v8a/CMakeFiles/rebuild_cache.dir
