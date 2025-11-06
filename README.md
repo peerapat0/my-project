@@ -1,3 +1,7 @@
+https://drive.google.com/file/d/1MBgIl-9fX_M81Yo_8LD61qMQwnRulRcU/view?usp=sharing (ตัวแอพพวงหรีด) 
+
+
+
 ## 📌 License / ข้อกำหนดการใช้งาน
 ลิขสิทธิ์ © 2025 Peerapat. สงวนลิขสิทธิ์ทุกประการ (All Rights Reserved)  
 - ห้ามนำโค้ดหรือส่วนหนึ่งของโปรเจกต์นี้ไปใช้ทำซ้ำ แจกจ่าย หรือสร้างรายได้โดยไม่ได้รับอนุญาต  
